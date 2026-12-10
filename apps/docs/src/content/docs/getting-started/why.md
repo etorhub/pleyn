@@ -40,7 +40,7 @@ So PLEYN moves the defence into `bun run check`.
 
 ## What you get
 
-**[`htmx-contract`](/htmx-contract/install/)** — seven rules and a model of
+**[`htmx-contract`](/htmx-contract/install/)** — eight rules and a model of
 htmx's swap algorithm, so a test can assert on the DOM *after* an interaction.
 Every rule is pinned against the markup of the failure it exists to catch: a
 rule that passes its own failure is decoration. Zero dependencies, knows nothing

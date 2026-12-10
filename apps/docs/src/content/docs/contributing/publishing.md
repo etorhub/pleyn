@@ -7,8 +7,8 @@ description: "Publish order: htmx-contract first, then create-pleyn."
 
 | Package | Version | Registry |
 | --- | --- | --- |
-| [`htmx-contract`](https://www.npmjs.com/package/htmx-contract) | `0.1.0` | public |
-| [`create-pleyn`](https://www.npmjs.com/package/create-pleyn) | `0.1.0` | public |
+| [`htmx-contract`](https://www.npmjs.com/package/htmx-contract) | `0.1.1` | public |
+| [`create-pleyn`](https://www.npmjs.com/package/create-pleyn) | `0.1.1` | public |
 
 Both were first published from GitHub Actions with provenance. Docs versioning
 follows **`create-pleyn`** — see [Docs sync](/contributing/docs/).

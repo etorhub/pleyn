@@ -26,14 +26,14 @@
     },
     "packages/create-pleyn": {
       "name": "create-pleyn",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "bin": {
         "create-pleyn": "./index.ts",
       },
     },
     "packages/htmx-contract": {
       "name": "htmx-contract",
-      "version": "0.1.0",
+      "version": "0.1.1",
     },
     "templates/app": {
       "name": "pleyn-app-template",

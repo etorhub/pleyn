@@ -111,6 +111,21 @@ export const UNBOUNDED_POLL = `<div id="job-4" hx-get="/jobs/4/fragment/status" 
 /** The same fragment declaring a bound. */
 export const BOUNDED_POLL = `<div id="job-4" hx-get="/jobs/4/fragment/status?attempt=8" hx-target="#job-4" hx-swap="outerHTML" hx-trigger="every 2s" data-poll-max="900">Working…</div>`;
 
+/**
+ * A delete whose main swap is a bare `<tr>`, sent ahead of an out-of-band
+ * `<div>` carrying the rebuilt `<table>`.
+ *
+ * htmx parses a response inside one `<template>`, which is the only reason the
+ * orphan `<tr>` survives at all — but it leaves the parser in a
+ * table-insertion mode for everything after it, and the real `<table>` that
+ * follows, one `<template>` deep, is not inserted: it is ignored. The
+ * out-of-band div comes back empty.
+ */
+export const BARE_ROW_THEN_OOB_TABLE = `<tr id="row-5" hidden></tr><div id="account-tree" hx-swap-oob="true"><table class="data"><thead><tr><th>Name</th></tr></thead><tbody><tr id="row-1"><td>Food</td></tr></tbody></table></div>`;
+
+/** The same response done right: a comment instead of the row, since the row's removal already travels out of band. */
+export const COMMENT_THEN_OOB_TABLE = `<!-- row-5 removed --><div id="account-tree" hx-swap-oob="true"><table class="data"><thead><tr><th>Name</th></tr></thead><tbody><tr id="row-1"><td>Food</td></tr></tbody></table></div>`;
+
 /** A minimal page to swap things into. */
 export const PAGE = `<!doctype html>
 <html lang="en">

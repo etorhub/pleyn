@@ -135,6 +135,7 @@ export default defineConfig({
                 { label: "unbounded-poll", slug: "htmx-contract/rules/unbounded-poll" },
                 { label: "dead-target", slug: "htmx-contract/rules/dead-target" },
                 { label: "dead-oob", slug: "htmx-contract/rules/dead-oob" },
+                { label: "oob-table-corrupted", slug: "htmx-contract/rules/oob-table-corrupted" },
               ],
             },
             { label: "API reference", slug: "htmx-contract/api" },

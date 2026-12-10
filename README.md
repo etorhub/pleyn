@@ -28,8 +28,8 @@ bun run docs:dev
 
 Early, and honest about it.
 
-- ✅ [`htmx-contract@0.1.0`](https://www.npmjs.com/package/htmx-contract) on npm (provenance)
-- ✅ [`create-pleyn@0.1.0`](https://www.npmjs.com/package/create-pleyn) on npm (provenance)
+- ✅ [`htmx-contract@0.1.1`](https://www.npmjs.com/package/htmx-contract) on npm (provenance)
+- ✅ [`create-pleyn@0.1.1`](https://www.npmjs.com/package/create-pleyn) on npm (provenance)
 - ✅ documentation site (`apps/docs`)
 - ✅ Trusted Publisher → GitHub Actions `publish.yml` (no long-lived npm token)
 - ⬜ a hosted demo

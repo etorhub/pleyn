@@ -1,6 +1,6 @@
 {
-  "createPleynVersion": "0.1.0",
-  "htmxContractVersion": "0.1.0",
+  "createPleynVersion": "0.1.1",
+  "htmxContractVersion": "0.1.1",
   "flags": [
     {
       "flag": "--no-docker",
@@ -43,6 +43,10 @@
     {
       "name": "dead-oob",
       "summary": "An out-of-band node whose target is missing, or which names no target."
+    },
+    {
+      "name": "oob-table-corrupted",
+      "summary": "A bare table-context tag ahead of an out-of-band <table>; htmx drops the table."
     }
   ],
   "exports": {

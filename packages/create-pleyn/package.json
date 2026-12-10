@@ -1,6 +1,6 @@
 {
   "name": "create-pleyn",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Creates a PLEYN application: Bun, Hono, htmx, Drizzle and Postgres, installed, migrated, seeded and running.",
   "type": "module",
   "license": "MIT",

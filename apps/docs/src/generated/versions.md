@@ -4,5 +4,5 @@ Docs versioning follows **`create-pleyn`** (the product entrypoint).
 
 | Package | Version |
 | --- | --- |
-| `create-pleyn` | 0.1.0 |
-| `htmx-contract` | 0.1.0 |
+| `create-pleyn` | 0.1.1 |
+| `htmx-contract` | 0.1.1 |

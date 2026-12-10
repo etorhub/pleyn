@@ -19,6 +19,8 @@ Import from `htmx-contract/fixtures`. Exercised in `regressions.test.ts`,
 | `LIST_WITH_ONE_ROW` + `DELETE_ROW_ONLY` | [target-identity-lost](/htmx-contract/rules/target-identity-lost/) |
 | `DELETE_WHOLE_LIST` | Correct last-row delete |
 | `UNBOUNDED_POLL` / `BOUNDED_POLL` | [unbounded-poll](/htmx-contract/rules/unbounded-poll/) |
+| `BARE_ROW_THEN_OOB_TABLE` | [oob-table-corrupted](/htmx-contract/rules/oob-table-corrupted/) bug |
+| `COMMENT_THEN_OOB_TABLE` | Fix: a comment where the bare row was |
 | `PAGE` | Minimal document to swap into |
 
 ## Poll helpers

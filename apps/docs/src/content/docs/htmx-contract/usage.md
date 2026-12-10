@@ -49,8 +49,9 @@ const violations = await checkResponse({
 
 Runs the document rules on the response, plus
 [dead-oob](/htmx-contract/rules/dead-oob/),
-[empty-after-oob](/htmx-contract/rules/empty-after-oob/), and
-[target-identity-lost](/htmx-contract/rules/target-identity-lost/).
+[empty-after-oob](/htmx-contract/rules/empty-after-oob/),
+[target-identity-lost](/htmx-contract/rules/target-identity-lost/), and
+[oob-table-corrupted](/htmx-contract/rules/oob-table-corrupted/).
 
 ## `swapAndCheck(options)`
 

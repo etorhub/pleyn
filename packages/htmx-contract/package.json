@@ -1,6 +1,6 @@
 {
   "name": "htmx-contract",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Checks the seam between the HTML a route returns and the DOM that receives it. Zero dependencies, built on Bun's HTMLRewriter.",
   "type": "module",
   "license": "MIT",

@@ -11,3 +11,4 @@ The rules `htmx-contract` enforces. Each has a narrative page under Rules.
 | [`unbounded-poll`](/htmx-contract/rules/unbounded-poll/) | hx-trigger="every …" with no declared bound. |
 | [`dead-target`](/htmx-contract/rules/dead-target/) | hx-target points at an id that is not in the document. |
 | [`dead-oob`](/htmx-contract/rules/dead-oob/) | An out-of-band node whose target is missing, or which names no target. |
+| [`oob-table-corrupted`](/htmx-contract/rules/oob-table-corrupted/) | A bare table-context tag ahead of an out-of-band <table>; htmx drops the table. |

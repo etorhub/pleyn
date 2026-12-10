@@ -12,7 +12,9 @@
 import { describe, expect, test } from "bun:test";
 
 import {
+  BARE_ROW_THEN_OOB_TABLE,
   BOUNDED_POLL,
+  COMMENT_THEN_OOB_TABLE,
   DELETE_ROW_ONLY,
   DELETE_WHOLE_LIST,
   LIST_WITH_ONE_ROW,
@@ -173,6 +175,39 @@ describe("a delete that returns only the row", () => {
     expect(html).toContain('id="item-list"');
     expect(html).toContain("Nothing here yet.");
     expect(html).not.toContain('id="item-1"');
+  });
+});
+
+describe("a bare row ahead of an out-of-band table", () => {
+  test("a bare row ahead of an out-of-band table is caught", async () => {
+    const found = await checkResponse({
+      page: PAGE,
+      response: BARE_ROW_THEN_OOB_TABLE,
+      target: "#row-5",
+      swap: "outerHTML",
+    });
+    expect(rules(found)).toContain("oob-table-corrupted");
+  });
+
+  test("a comment in its place is not", async () => {
+    const found = await checkResponse({
+      page: PAGE,
+      response: COMMENT_THEN_OOB_TABLE,
+      target: "#row-5",
+      swap: "outerHTML",
+    });
+    expect(rules(found)).not.toContain("oob-table-corrupted");
+  });
+
+  test("an out-of-band table with nothing ahead of it is not flagged either", async () => {
+    // The rule only fires when the orphan comes *before* the table it corrupts.
+    const found = await checkResponse({
+      page: PAGE,
+      response: `<div id="item-table" hx-swap-oob="true"><table><tbody><tr id="row-1"><td>x</td></tr></tbody></table></div><tr id="row-5" hidden></tr>`,
+      target: "#row-5",
+      swap: "outerHTML",
+    });
+    expect(rules(found)).not.toContain("oob-table-corrupted");
   });
 });
 
